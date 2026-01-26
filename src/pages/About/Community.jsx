@@ -1,5 +1,5 @@
 import React from "react";
-import { CommunityWrapper } from "../../styles/Community.jsx";
+import { CommunityWrapper } from "../../styles/CommunityStyles.jsx";
 
 const Community = () => {
   return (
