@@ -1,5 +1,5 @@
 import React from "react";
-import { WorkshopsWrapper } from "../../styles/Workshops.jsx";
+import { WorkshopsWrapper } from "../../styles/WorkshopsStyles";
 
 
 const Workshops = () => {

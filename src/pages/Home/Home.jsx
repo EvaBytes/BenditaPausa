@@ -1,27 +1,20 @@
-import React, { useState } from "react";
+import React from "react";
 import { HeroSection } from "../../styles/HeroSectionStyles.jsx";
-import { ShopCategoriesSection } from "../../pages/Home/ShopCategories.jsx";
-
+import { ShopCategoriesSection } from "./ShopCategories.jsx";
 
 const Home = () => {
   return (
-    <div className="home">
+    <>
       <HeroSection>
-      <h1 className="mainline">
-        Descubre <br /> el arte de <br />la pausa
-      </h1>
+        <h1 className="mainline">
+          Descubre <br /> el arte de <br />la pausa
+        </h1>
         <h5 className="subheadline">del campo <br />a tus agujas</h5>
       </HeroSection>
 
       <ShopCategoriesSection />
-
-  </div>
-
-
+    </>
   );
 };
-
-
-
 
 export { Home };

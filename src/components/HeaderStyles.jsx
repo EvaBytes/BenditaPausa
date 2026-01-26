@@ -208,3 +208,16 @@ export const IconsContainer = styled.div`
     }
   }
 `;
+
+export const StyledNavLink = styled.a`
+  font-weight: 600;
+  color: #186471;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  text-decoration: none;
+
+  &:hover {
+    color: #0f4a4a; 
+    font-weight: 800;
+  }
+`;
